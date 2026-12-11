@@ -1,0 +1,55 @@
+/* Palette provenance: sampled from brand/LOGO NEURAPEDIA PNG.png (2000 x 2000, RGBA, fully opaque).
+   --brand-blue   the field, 86.01% of pixels
+   --brand-paper  the letter mark, 10.72% of pixels (matches the transparent variant's mark)
+   Every other colour is a mix of these two, or of one with the CSS keyword black.
+   This is the only file allowed to hold colour literals. */
+:root {
+  --brand-blue: #2536f5;
+  --brand-paper: #f4f3ef;
+
+  color-scheme: light;
+  --color-accent: var(--brand-blue);
+  --color-bg: var(--brand-paper);
+  --color-ink: color-mix(in srgb, var(--brand-blue) 14%, black);
+  --color-ink-2: color-mix(in srgb, var(--color-ink) 82%, var(--brand-paper));
+  --color-muted: color-mix(in srgb, var(--color-ink) 64%, var(--brand-paper));
+  --color-rule: color-mix(in srgb, var(--color-ink) 11%, var(--brand-paper));
+  --color-rule-2: color-mix(in srgb, var(--color-ink) 19%, var(--brand-paper));
+  --color-edge: color-mix(in srgb, var(--color-ink) 38%, var(--brand-paper));
+  --color-raise: color-mix(in srgb, var(--brand-blue) 4%, var(--brand-paper));
+  --color-hover: color-mix(in srgb, var(--brand-blue) 8%, var(--brand-paper));
+  --color-tint: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  --color-select: color-mix(in srgb, var(--color-accent) 22%, transparent);
+  --color-topbar: color-mix(in srgb, var(--color-bg) 90%, transparent);
+  --color-shadow: color-mix(in srgb, var(--color-ink) 16%, transparent);
+  --color-btn: var(--color-ink);
+  --color-btn-hover: color-mix(in srgb, var(--color-ink) 80%, var(--brand-blue));
+  --color-on-btn: var(--brand-paper);
+
+  /* the blue stage in the hero keeps brand colours in both themes */
+  --color-stage: var(--brand-blue);
+  --color-on-stage: var(--brand-paper);
+  --color-stage-dot: color-mix(in srgb, var(--brand-paper) 30%, transparent);
+  --color-stage-edge: color-mix(in srgb, var(--brand-paper) 45%, transparent);
+  --color-bubble: var(--brand-paper);
+  --color-bubble-ink: color-mix(in srgb, var(--brand-blue) 85%, black);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-accent: color-mix(in srgb, var(--brand-blue) 52%, var(--brand-paper));
+  --color-bg: color-mix(in srgb, var(--brand-blue) 7%, black);
+  --color-ink: var(--brand-paper);
+  --color-ink-2: color-mix(in srgb, var(--brand-paper) 80%, var(--color-bg));
+  --color-muted: color-mix(in srgb, var(--brand-paper) 62%, var(--color-bg));
+  --color-rule: color-mix(in srgb, var(--brand-paper) 12%, var(--color-bg));
+  --color-rule-2: color-mix(in srgb, var(--brand-paper) 20%, var(--color-bg));
+  --color-edge: color-mix(in srgb, var(--brand-paper) 36%, var(--color-bg));
+  --color-raise: color-mix(in srgb, var(--brand-blue) 14%, var(--color-bg));
+  --color-hover: color-mix(in srgb, var(--brand-blue) 22%, var(--color-bg));
+  --color-shadow: color-mix(in srgb, black 60%, transparent);
+  --color-btn: var(--brand-paper);
+  --color-btn-hover: color-mix(in srgb, var(--brand-paper) 86%, var(--brand-blue));
+  --color-on-btn: color-mix(in srgb, var(--brand-blue) 14%, black);
+  --color-stage: color-mix(in srgb, var(--brand-blue) 78%, black);
+}
